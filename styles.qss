@@ -1,0 +1,22 @@
+QWidget { background: #161920; color: #eef2fa; font-family: "Segoe UI Variable Text", "Segoe UI"; font-size: 14px; }
+QLabel { background: transparent; }
+QLabel#logo { font-size: 26px; font-weight: 700; color: #22e4ff; }
+QLabel#muted { color: #929bb0; font-size: 13px; }
+QLabel#cardTitle { font-size: 15px; font-weight: 600; }
+QLabel#hardware { background: #111318; border: 1px solid #2a303d; border-radius: 14px; padding: 10px 16px; }
+QFrame#card { background: rgba(38, 46, 64, 0.72); border: 1px solid rgba(34, 228, 255, 0.28); border-radius: 16px; }
+QFrame#card:hover { border-color: #22e4ff; }
+QFrame#card QLabel { border: none; }
+QLabel#pill { background: #394256; color: #c3cbdc; border-radius: 11px; padding: 3px 10px; font-size: 12px; }
+QLabel#pill[on="true"] { background: #3ddc84; color: #06130b; font-weight: 700; }
+QPushButton { background: #252b39; border: 1px solid #394256; border-radius: 15px; min-height: 30px; padding: 0 12px; }
+QPushButton:hover, QPushButton:focus { border-color: #22e4ff; }
+QPushButton#primary { background: #22e4ff; border-color: #22e4ff; color: #071018; font-weight: 700; }
+QPushButton#danger { border-color: #ff5ca8; color: #ff9bca; }
+QToolButton#pick { border: 2px solid #323a4c; border-radius: 12px; padding: 5px; }
+QToolButton#pick:hover, QToolButton#pick:focus { border-color: #22e4ff; }
+QToolButton::menu-indicator { image: none; }
+QLineEdit { background: #0f1116; border: 1px solid #394256; border-radius: 8px; min-height: 30px; padding: 0 10px; }
+QMenu { background: #1f2430; border: 1px solid #394256; }
+QMenu::item:selected { background: #22e4ff; color: #071018; }
+QStatusBar { background: #111318; }
