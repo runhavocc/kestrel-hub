@@ -6,6 +6,8 @@
 
 Command center for the Kestrel suite: launch, stop and theme every app from one window.
 
+<p align="center"><img src="demo.gif" width="960" alt="Kestrel Hub demo"></p>
+
 **[Download Windows 64-bit `.exe` (No Python Required)](https://github.com/runhavocc/kestrel-hub/releases/latest)**
 
 Extract the zip. To link the suite apps, extract every zip into the same parent folder. The build is unsigned, so SmartScreen may warn: choose **More info**, then **Run anyway**.
@@ -30,6 +32,12 @@ Windows 11 command center for Kestrel Launcher, KestrelClip, KestrelBoost and Ke
 - `python ui_main.py --smoke` checks detection and stats. Close the window to the tray; quit from the tray menu.
 
 License: GPL-3.0-or-later.
+
+## FAQ
+
+### Why does Windows SmartScreen warn on the `.exe`?
+
+The builds are unsigned. Code-signing certificates typically cost $100-300+ a year, and this is a free open-source project. SmartScreen warns about unsigned or little-known downloads; choose **More info**, then **Run anyway**. The full Python source code is in this repository, so you can read it or run the app from source instead.
 
 ## Why This vs. Paid/Bloated Apps
 
